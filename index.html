@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Hijab Instan Skoder — Classic Neutral (Mobile)</title>
+  <meta name="description" content="Hijab Instan Skoder — Jersey Super, nyaman dan praktis. Promo spesial hari ini." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#FBFBFB;
+      --card:#FFFFFF;
+      --accent:#6B6B6B; /* neutral */
+      --accent-2:#E9E7E4;
+      --muted:#7A7A7A;
+      --soft:#F3F2F1;
+      --radius:14px;
+      --shadow:0 8px 30px rgba(25,20,20,0.06);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,Segoe UI,Roboto,-apple-system,'Helvetica Neue',Arial;background:var(--bg);color:#222;-webkit-text-size-adjust:100%}
+
+    /* mobile single column */
+    .wrap{max-width:420px;margin:0 auto;padding:14px}
+    .card{background:var(--card);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+
+    /* hero */
+    .hero img{display:block;width:100%;height:auto;border-radius:12px}
+
+    /* header */
+    .title{padding:12px 6px;text-align:center}
+    h1{font-size:20px;margin:6px 0 4px;color:#222;font-weight:700}
+    .lead{font-size:13px;color:var(--muted);margin:0}
+    .desc{font-size:14px;color:#333;line-height:1.5;margin:10px 6px;text-align:left}
+
+    .meta{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:8px}
+    .chip{background:var(--soft);padding:6px 10px;border-radius:999px;font-size:12px;color:var(--accent-2);border:1px solid rgba(120,120,120,0.06)}
+
+    /* details */
+    .details{padding:12px;margin-top:10px;background:#fff;border-radius:12px}
+    .details h3{margin:0 0 8px;color:#222;font-size:15px}
+    .details ul{padding-left:16px;margin:0;color:#333;font-size:14px;line-height:1.6}
+    .details li{padding:6px 0;border-bottom:1px dashed rgba(200,200,200,0.07)}
+
+    /* gallery */
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px}
+    .gallery img{width:100%;height:auto;border-radius:10px}
+    .caption{font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+
+    /* variants with captions */
+    .variants{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:10px;overflow-x:auto}
+    .variant{display:flex;flex-direction:column;align-items:center;font-size:12px}
+    .variant img{width:86px;height:86px;object-fit:cover;border-radius:10px}
+    .variant .label{margin-top:6px;color:#444}
+
+    /* testimonials */
+    .testi{padding:10px;margin-top:8px;display:flex;flex-direction:column;gap:8px}
+    .bubble{background:linear-gradient(180deg,#fff,#F7F6F5);padding:10px;border-radius:12px;border:1px solid rgba(140,140,140,0.05)}
+    .bubble .name{font-weight:700;font-size:13px;color:#222}
+    .bubble .text{font-size:13px;color:#333}
+
+    /* buy card */
+    .buy{padding:12px;margin-top:12px;background:#fff;border-radius:12px;box-shadow:0 8px 20px rgba(40,30,30,0.04)}
+    .promo-label{text-align:center;color:var(--muted);font-weight:700}
+    .price{display:flex;justify-content:center;align-items:baseline;gap:12px;margin-top:8px}
+    .price .promo{font-size:22px;color:#C0392B;font-weight:800}
+    .price .normal{font-size:13px;color:var(--muted);text-decoration:line-through}
+    .saving{text-align:center;color:#2b8f71;font-weight:700;margin-top:6px}
+
+    /* countdown */
+    .countdown{display:flex;justify-content:center;gap:8px;margin-top:10px}
+    .box{background:#fff;padding:8px 10px;border-radius:10px;min-width:52px;text-align:center;box-shadow:0 6px 18px rgba(40,30,30,0.05)}
+    .num{font-weight:800;font-size:15px}
+    .lbl{font-size:11px;color:var(--muted)}
+
+    /* notes */
+    .notes{padding:10px;color:var(--muted);font-size:13px}
+    .notes li{margin:6px 0}
+
+    /* promo image above form */
+    .promo-img{position:relative;margin-top:10px;border-radius:12px;overflow:hidden}
+    .promo-img img{width:100%;height:auto;display:block}
+    .promo-badge{position:absolute;left:12px;top:12px;background:#F5EFEA;color:#8A3B2F;padding:8px 12px;border-radius:999px;font-weight:800;box-shadow:0 8px 28px rgba(138,59,47,0.08)}
+
+    /* embed wrapper */
+    .embed-wrap{padding:10px}
+
+    /* sticky CTA */
+    .cta-wrap{position:fixed;left:0;right:0;bottom:0;padding:12px;background:linear-gradient(180deg,transparent,rgba(251,250,249,0.95));pointer-events:none}
+    .cta{max-width:420px;margin:0 auto;display:flex;gap:10px;align-items:center;pointer-events:auto}
+    .btn-order{flex:1;background:#2D2D2D;color:#fff;border:none;padding:14px;border-radius:12px;font-weight:800;font-size:15px}
+    .btn-wh{width:54px;background:#fff;border-radius:12px;padding:10px;display:flex;align-items:center;justify-content:center}
+
+    @media (max-width:360px){h1{font-size:18px}.variant img{width:72px;height:72px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- MAIN IMAGE -->
+    <div class="card" style="padding:0;overflow:hidden">
+      <img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0t-mcxniffnyexz54.webp" alt="Hijab Instan Skoder" style="width:100%;height:auto;display:block">
+    </div>
+
+    <!-- TITLE & DESCRIPTION -->
+    <div class="title">
+      <h1>Hijab Instan Skoder</h1>
+      <p class="lead">✨ Hijab Instan Jersey Super — Simple, Stylish, & Nyaman Maksimal! ✨</p>
+    </div>
+
+    <p class="desc">Tampil effortless setiap hari dengan Hijab Instan berbahan Jersey Super yang lembut, adem, dan elastis. Desainnya super simple dengan detail serut kanan-kiri yang bisa kamu atur sesuai gaya — praktis tapi tetap modis! 💖 Ringan di kepala, mudah dipakai, dan tetap rapi seharian. Cocok buat kamu yang aktif tapi ingin tetap anggun.</p>
+
+    <div class="meta">
+      <div class="chip">Jersey Super</div>
+      <div class="chip">Simple & Praktis</div>
+      <div class="chip">Nyaman Seharian</div>
+    </div>
+
+    <!-- DETAILS -->
+    <div class="details card">
+      <h3>Detail & Keunggulan</h3>
+      <ul>
+        <li>Jahitan Rapi</li>
+        <li>Tidak Menerawang</li>
+        <li>Pet Antem</li>
+        <li>Tidak Meleyot</li>
+        <li>Panjang Depan: 75 cm</li>
+        <li>Panjang Belakang: 85 cm</li>
+        <li>Lingkar Wajah: 54 cm</li>
+      </ul>
+    </div>
+
+    <!-- PRODUCT DETAIL IMAGES -->
+    <div class="gallery card">
+      <div>
+        <img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0l-mcxniffo88x38e.webp" alt="detail 1">
+        <div class="caption">Potongan rapi & detail serut.</div>
+      </div>
+      <div>
+        <img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk1-m94f156dogzm6d.webp" alt="detail 2">
+        <div class="caption">Bahan jersey super yang elastis dan adem.</div>
+      </div>
+    </div>
+
+    <div class="gallery card" style="margin-top:8px">
+      <div>
+        <img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0j-mcxniffo6ucn49.webp" alt="detail 3">
+        <div class="caption">Pet antem rapi, percaya diri seharian.</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;padding:6px;color:var(--muted);font-size:13px">Lihat ukuran & fitting.</div>
+    </div>
+
+    <!-- VARIANTS WITH LABELS -->
+    <h3 style="margin:10px 6px 6px;color:#222;font-size:15px">Varian Warna</h3>
+    <div class="variants card" aria-hidden="false">
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk6-m94f156dg1ky2e.webp" alt><div class="label">Mustard</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk6-m94f156dhg5e56.webp" alt><div class="label">Hitam</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk0-m94f156diupu4c.webp" alt><div class="label">Navy</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk5-m94f156dk9aa6d.webp" alt><div class="label">Maroon</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbke-m94f156dlnuq0d.webp" alt><div class="label">Moca</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk2-m94f156dn2f657.webp" alt><div class="label">Tan</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk1-m94f156dogzm6d.webp" alt><div class="label">Lavender</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbkd-m94f156dpvk249.webp" alt><div class="label">Dusty Pink</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbkd-m94f156dra4ice.webp" alt><div class="label">Coksu</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk0-m94f156dsooycd.webp" alt><div class="label">Abu Muda</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk3-m94f464bzbpe38.webp" alt><div class="label">Olive</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbkc-m94f464c0q9u7f.webp" alt><div class="label">Merah Cabe</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbke-m94f464c24uaed.webp" alt><div class="label">Abu Tua</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk1-m94f464c3jeq1a.webp" alt><div class="label">Denim</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbkb-m94f464c4xz6d4.webp" alt><div class="label">Sage</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7rbk2-m94f464c6cjmf1.webp" alt><div class="label">Merah Bata</div></div>
+      <div class="variant"><img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0l-mcxniffnu78n44.webp" alt><div class="label">Putih Tulang</div></div>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <h3 style="margin:10px 6px 6px;color:#222;font-size:15px">Testimoni Pelanggan</h3>
+    <div class="testi">
+      <div class="bubble"><div class="name">Nina, Jakarta</div><div class="text">"Ringan dan nggak bikin gerah — cocok untuk dipakai seharian. Petnya rapi dan bahannya nggak nerawang. Recommended! ⭐⭐⭐⭐⭐"</div></div>
+      <div class="bubble"><div class="name">Mega, Yogyakarta</div><div class="text">"Simple dipakai, langsung rapi tanpa ribet. Banyak warna lucu, kualitas harga sesuai."</div></div>
+      <div class="bubble"><div class="name">Hesti, Bekasi</div><div class="text">"Serutnya praktis, ukuran pas dan tidak meleyot. Sudah repurchase 2x!"</div></div>
+    </div>
+
+    <!-- PRICE & PROMO -->
+    <div class="buy card">
+      <div class="promo-label">PROMO SPESIAL HARI INI</div>
+      <div style="text-align:center;margin-top:6px;color:#222">Dapatkan Diskon Spesial Untuk Hari Ini Saja — Harga Akan Kembali Normal Setelah Promo</div>
+
+      <div class="price">
+        <div class="promo">RP 155.000</div>
+        <div class="normal">RP 215.000</div>
+      </div>
+      <div class="saving">Anda Hemat RP 60.000</div>
+
+      <div style="text-align:center;margin-top:10px;font-weight:700;color:#222">Promo Berakhir Dalam:</div>
+      <div class="countdown" id="countdown">
+        <div class="box"><div class="num" id="d">00</div><div class="lbl">hari</div></div>
+        <div class="box"><div class="num" id="h">00</div><div class="lbl">jam</div></div>
+        <div class="box"><div class="num" id="m">00</div><div class="lbl">menit</div></div>
+        <div class="box"><div class="num" id="s">00</div><div class="lbl">detik</div></div>
+      </div>
+
+      <ul class="notes" style="margin-top:10px">
+        <li>Pengiriman 2 - 4 Hari Setelah Pemesanan</li>
+        <li>Mohon Isi Alamat Dengan Lengkap</li>
+        <li>100% Product Original</li>
+      </ul>
+
+      <!-- promo image above form -->
+      <div class="promo-img">
+        <img src="https://i.postimg.cc/K8xMnLdG/codgif-ezgif-com-crop.gif" alt="promo order">
+        <div class="promo-badge">DISKON SPESIAL — ORDER SEKARANG</div>
+      </div>
+
+      <!-- ORDER FORM EMBED -->
+      <div class="embed-wrap">
+        <!-- OrderOnline Embed Code - v8.0.4 -->
+<div class="ooef"> <form class="orderonline-embed-form" data-username="vita" data-product-slug="hijab-instan-skoder" data-product-id="68e53b2d8bdc7b1d6604cb7f" id="oo-embed-form-hijab-instan-skoder-4944" data-origin="orderonline"> <div class="ooef-loader"><style>.ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}@keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}@-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}.ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}.ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}.ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}@-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}@keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}</style><div aria-live="polite" role="status"><div>Loading...</div></div></div> </form> </div> <script> if (typeof xLogError != 'function') { var xLogError = function (error) { var req = new XMLHttpRequest(); var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack }); var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error'; req.open('POST', 'https://api.orderonline.id/log', true); req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded'); req.send(params); }; } try { if (typeof xEmbedScript != 'function') { var xEmbedScript = function () { !function(w, d, e, v, id, t, s) { if (d.getElementById(id)) return; t = d.createElement(e);t.async = !0;t.src = v;t.id = id; s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js'); }; } if (typeof xEmbedInit != 'function') { var xEmbedInit = function (w, n) { if (w.ooe) return; n = w.ooe = function() { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!w._ooe) w._ooe = n; n.push = n;n.loaded = !0;n.version = '8.0.4';n.queue = []; }; } xEmbedInit(window); ooe('setup', 'redirect', 'https://vita.orderonline.id'); ooe('init', '5f1a8627a9bf8058b0424f32', '68e53b2d8bdc7b1d6604cb7f', '68e53b2d8bdc7b1d6604cb80', 'oo-embed-form-hijab-instan-skoder-4944', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":false,"triggerGtm":false}); if (!window.jQuery) { !function(w, d, e, v, id, t, s) { if (d.getElementById(id)) return; t = d.createElement(e);t.async = !0;t.src = v;t.id = id; t.addEventListener('load', xEmbedScript); s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery'); } else { xEmbedScript(); } } catch (e) { xLogError(e); throw e; } </script> <!-- End OrderOnline Embed Code -->
+      </div>
+    </div>
+
+    <footer style="text-align:center;color:var(--muted);font-size:12px;margin:12px 0">© <span id="year"></span> Vita • Simple, Stylish, Reliable</footer>
+  </div>
+
+  <!-- sticky CTA -->
+  <div class="cta-wrap">
+    <div class="cta">
+      <button class="btn-order" onclick="scrollToForm()">Order Sekarang • RP 155.000</button>
+      <a class="btn-wh" href="https://wa.me/?text=Saya%20mau%20order%20Hijab%20Instan%20Skoder" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20.5 3.5L3.5 20.5V23h2.5L23 5.5V3.5h-2.5z" fill="#25D366"/></svg></a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Countdown default: end today 23:59:59 local
+    (function(){
+      var end = new Date(); end.setHours(23,59,59,999);
+      if(new Date() > end) end.setDate(end.getDate()+1);
+      function update(){
+        var now=new Date(); var diff=Math.max(0,end-now);
+        var days=Math.floor(diff/86400000);
+        var hours=Math.floor(diff/3600000)%24;
+        var mins=Math.floor(diff/60000)%60;
+        var secs=Math.floor(diff/1000)%60;
+        document.getElementById('d').textContent=String(days).padStart(2,'0');
+        document.getElementById('h').textContent=String(hours).padStart(2,'0');
+        document.getElementById('m').textContent=String(mins).padStart(2,'0');
+        document.getElementById('s').textContent=String(secs).padStart(2,'0');
+      }
+      update(); setInterval(update,1000);
+    })();
+
+    function scrollToForm(){
+      var el = document.querySelector('.embed-wrap');
+      if(el) el.scrollIntoView({behavior:'smooth',block:'center'});
+    }
+  </script>
+</body>
+</html>
